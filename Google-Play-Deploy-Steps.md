@@ -7,6 +7,9 @@
 * check that `keystore.properties` file has all fields filled in
 
 **Main lanes**
+* `beta`
+* `internal`
+* `release`
 
 **Prepare store presence**
 * photos
