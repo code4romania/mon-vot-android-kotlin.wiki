@@ -7,4 +7,8 @@
 
 **Main lanes**
 
-**Prepare store photos and other details**
+**Prepare store presence**
+* photos
+* other details & texts
+* review audience & other settings
+* check available privacy policy docs
