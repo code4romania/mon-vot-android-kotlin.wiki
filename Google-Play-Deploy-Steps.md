@@ -3,7 +3,8 @@
 * make sure apply plugin lines are not commented out in build.gradle
 
 **Setup for Fastlane**
-* add fastlane/gpa.json in order to use fastlane for deploying
+* add `fastlane/gpa.json` in order to use fastlane for deploying - path to it should be filled in `Appfile`
+* check that `keystore.properties` file has all fields filled in
 
 **Main lanes**
 
