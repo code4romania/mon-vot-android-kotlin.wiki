@@ -7,9 +7,9 @@
 * check that `keystore.properties` file has all fields filled in
 
 **Main lanes**
-* `beta`
-* `internal`
-* `release`
+* `internal` - submit app to store in internal testing
+* `beta` - submit app to store in beta
+* `release` - submit new app release to store
 
 **Prepare store presence**
 * photos
