@@ -1,5 +1,7 @@
 **Vote Monitor** - a digital tool for election monitoring
 
+![](https://raw.githubusercontent.com/code4romania/mon-vot-android-kotlin/develop/vote_monitor_diagram.png)
+
 [Google Play Deploy Steps](https://github.com/code4romania/mon-vot-android-kotlin/wiki/Google-Play-Deploy-Steps)
 
 [Steps for app localisation](https://github.com/code4romania/mon-vot-android-kotlin/wiki/Steps-for-app-localisation)
